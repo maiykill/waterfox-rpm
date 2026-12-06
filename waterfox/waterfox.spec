@@ -2,7 +2,7 @@
 %global internal_name waterfox
 
 Name:           %{application_name}
-Version:         6.7.9
+Version:         6.7.10
 Release:         1%{?dist}
 Summary:        Waterfox Web Browser
 
@@ -104,6 +104,8 @@ rm -rf %{buildroot}
 %doc %{_docdir}/%{application_name}/README.md
 
 %changelog
+* Sun Dec 06 2026 build-bot <actions-build-bot@github.com> - 6.7.10-1
+- Updated to Waterfox 6.7.10
 * Sun Nov 22 2026 build-bot <actions-build-bot@github.com> - 6.7.9-1
 - Updated to Waterfox 6.7.9
 * Sat Nov 07 2026 build-bot <actions-build-bot@github.com> - 6.7.8-1
